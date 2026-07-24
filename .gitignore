@@ -1,0 +1,6 @@
+.env
+data/raw/
+.venv/
+__pycache__/
+models/
+data/labels*/votes_*.jsonl

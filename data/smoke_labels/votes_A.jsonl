@@ -1,0 +1,12 @@
+{"qid": "s1", "query": "men's shirts", "variant": "A", "label": "SIMPLE", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s2", "query": "shirts for a beach wedding in hawaii in summer", "variant": "A", "label": "COMPLEX", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s3", "query": "nike air max 90 size 11", "variant": "A", "label": "SIMPLE", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s4", "query": "best vacuum for pet hair", "variant": "A", "label": "COMPLEX", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s5", "query": "tv under 500", "variant": "A", "label": "SIMPLE", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s6", "query": "tv under 500 for bright room gaming", "variant": "A", "label": "COMPLEX", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s7", "query": "dyson v15 vs shark stratos", "variant": "A", "label": "COMPLEX", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s8", "query": "wedding dress", "variant": "A", "label": "SIMPLE", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s9", "query": "gifts for 10 year old who likes space", "variant": "A", "label": "COMPLEX", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s10", "query": "stainless steel dishwasher", "variant": "A", "label": "SIMPLE", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s11", "query": "how to get red wine out of carpet", "variant": "A", "label": "COMPLEX", "why": null, "usage": {"in": 870, "out": 277, "think": null}}
+{"qid": "s12", "query": "best coffee maker", "variant": "A", "label": "COMPLEX", "why": null, "usage": {"in": 870, "out": 277, "think": null}}

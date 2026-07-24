@@ -1,0 +1,33 @@
+{
+  "n_enrich": 2000,
+  "enrich_complex_rate": 0.066,
+  "challenge_n": 1000,
+  "challenge_complex_n": 65,
+  "challenge": {
+    "tfidf_logreg_enriched": {
+      "acc": 0.94,
+      "complex_recall": 0.35384615384615387,
+      "simple_fpr": 0.019251336898395723
+    },
+    "tfidf_logreg": {
+      "acc": 0.936,
+      "complex_recall": 0.4,
+      "simple_fpr": 0.026737967914438502
+    },
+    "distilbert_ft_enriched": {
+      "acc": 0.933,
+      "complex_recall": 0.46153846153846156,
+      "simple_fpr": 0.034224598930481284
+    },
+    "distilbert_ft": {
+      "acc": 0.937,
+      "complex_recall": 0.2923076923076923,
+      "simple_fpr": 0.01818181818181818
+    },
+    "heuristic": {
+      "acc": 0.806,
+      "complex_recall": 0.5846153846153846,
+      "simple_fpr": 0.1786096256684492
+    }
+  }
+}

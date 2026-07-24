@@ -1,0 +1,12 @@
+{"qid": "s1", "query": "men's shirts", "variant": "B", "label": "SIMPLE", "why": "Direct category lookup, standard search page suffices.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s2", "query": "shirts for a beach wedding in hawaii in summer", "variant": "B", "label": "COMPLEX", "why": "Occasion/context needs translation into product attributes.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s3", "query": "nike air max 90 size 11", "variant": "B", "label": "SIMPLE", "why": "Product + attribute lookup, standard search page suffices.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s4", "query": "best vacuum for pet hair", "variant": "B", "label": "COMPLEX", "why": "Advice/recommendation intent, requires synthesis.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s5", "query": "tv under 500", "variant": "B", "label": "SIMPLE", "why": "Category + price filter, standard search page suffices.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s6", "query": "tv under 500 for bright room gaming", "variant": "B", "label": "COMPLEX", "why": "Price + use case/persona, requires trade-offs and synthesis.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s7", "query": "dyson v15 vs shark stratos", "variant": "B", "label": "COMPLEX", "why": "Comparison between named options, requires synthesis.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s8", "query": "wedding dress", "variant": "B", "label": "SIMPLE", "why": "Canonical category, standard search page suffices.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s9", "query": "gifts for 10 year old who likes space", "variant": "B", "label": "COMPLEX", "why": "Gift discovery with recipient inference, requires synthesis.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s10", "query": "stainless steel dishwasher", "variant": "B", "label": "SIMPLE", "why": "Category + attribute lookup, standard search page suffices.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s11", "query": "how to get red wine out of carpet", "variant": "B", "label": "COMPLEX", "why": "Question-form/informational intent, requires explanation.", "usage": {"in": 971, "out": 466, "think": null}}
+{"qid": "s12", "query": "best coffee maker", "variant": "B", "label": "COMPLEX", "why": "Bare superlative, advice intent, requires synthesis.", "usage": {"in": 971, "out": 466, "think": null}}
