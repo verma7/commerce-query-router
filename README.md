@@ -1,5 +1,9 @@
 # Commerce Query Router
 
+**Code:** https://github.com/verma7/commerce-query-router ·
+**Research report:** https://verma7.com/research/query-routing/ ·
+**Live demo:** https://verma7.com/research/query-routing/demo/
+
 Binary classifier that routes e-commerce search queries either to the
 traditional search backend (**SIMPLE**, e.g. "men's shirts") or to an
 LLM-generated shopping overview (**COMPLEX**, e.g. "shirts for a beach wedding
@@ -52,4 +56,7 @@ LLM baseline).
    breakdown -> `results/metrics.json`.
 
 Datasets are not committed (see `data/raw/MANIFEST.json` for sources/licenses).
-Full methodology and results: see the research report artifact.
+Full methodology and results: https://verma7.com/research/query-routing/
+
+`deploy/` contains the int8 ONNX export and the lightweight server that powers
+the live demo (see `HOSTING.md` in verma7/verma7.com for the VM setup).

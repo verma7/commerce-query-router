@@ -4,3 +4,6 @@ data/raw/
 __pycache__/
 models/
 data/labels*/votes_*.jsonl
+deploy/model.onnx
+deploy/__pycache__/
+data/smoke_*
